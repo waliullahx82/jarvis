@@ -1,0 +1,21 @@
+{
+  "session_id": "b7f6c689-8215-456a-a191-aaa2b1aa499b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What can you do?"
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    },
+    {
+      "role": "user",
+      "content": "Who ami?"
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "session_id": "8936bcb9-4655-4472-a6e3-9b8da9475643",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Play some music"
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    }
+  ]
+}

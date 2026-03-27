@@ -1,0 +1,13 @@
+{
+  "session_id": "9004fba2-e8ee-4599-9ada-a3052ed8bc0b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Whassup"
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    }
+  ]
+}
